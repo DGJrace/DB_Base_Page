@@ -1,0 +1,77 @@
+p {
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+div.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;         
+    justify-content: center; 
+    padding: 20px;
+    gap: 20px;
+}
+
+div.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+
+div.card h3 {
+    margin-top: 0;
+    color: darkred;
+    border-bottom: 2px solid gray;
+    padding-bottom: 5px;
+}
+
+div.card input, div.card textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+div.card ul {
+    padding-left: 20px;
+}
+
+div.main-login-container {
+    display: flex;
+    flex-direction: column;  
+    align-items: center;     
+    justify-content: center; 
+    height: 70vh;            
+}
+
+h2.start {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;   
+    font-size: 35px;       
+}
+
+button.login {
+    background-color: red;   
+    color: white;
+    font-size: 20px;        
+    height: 80px;            
+    width: 180px;           
+    border: 2px solid white; 
+    border-radius: 10px;     
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.login:hover {
+    background-color: darkred; 
+    transform: scale(1.05);   
+}
+
+div.btn-container {
+    display: flex;           
+    justify-content: center; 
+    align-items: center;     
+    gap: 30px;               
+}
